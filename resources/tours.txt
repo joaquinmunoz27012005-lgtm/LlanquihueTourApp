@@ -1,0 +1,5 @@
+Ruta de los Lagos;Gastronómico;35000;Carlos Soto;+56912345678
+Paseo por el Llanquihue;Lacustre;20000;Ana Gómez;+56987654321
+Excursión Volcán Calbuco;Aventura;45000;Pedro Perez;+56911223344
+Ruta del Cordero;Gastronómico;28000;María Silva;+56955443322
+City Tour Puerto Varas;Cultural;15000;Juan Torres;+56999887766
